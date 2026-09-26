@@ -1,4 +1,4 @@
-** Descripción general
+## Descripción general
 
 En este proyecto se desarrolló y validó una propuesta de automatización para un sistema de transporte y empaquetado de mandarinas, representando de manera secuencial las diferentes etapas del proceso, la solución contempla el transporte del producto mediante bandas, su recorrido por las diferentes secciones del sistema, el llenado progresivo de cajas, el retiro de una caja una vez completado el proceso y la preparación del sistema para continuar con un nuevo ciclo el desarrollo se aborda progresivamente mediante diseño de la lógica de control, simulación en CODESYS, desarrollo de una interfaz HMI, validación funcional y posterior implementación sobre el prototipo físico.
 
@@ -13,7 +13,7 @@ Rol: Transcripción del sistema Ladder a OpenPLC y desarrollo de la maquetación
 
 Nota: Aunque se establecieron responsabilidades principales para organizar el trabajo, la integración y validación de la solución fueron realizadas de manera colaborativa por los integrantes del equipo.
 
-** Contenido de la documentación: 
+## Contenido de la documentación: 
 
 La Wiki se encuentra organizada de acuerdo con las principales etapas desarrolladas durante el proyecto.
 
@@ -31,7 +31,7 @@ La Wiki se encuentra organizada de acuerdo con las principales etapas desarrolla
 
 **7. Declaración de uso de herramientas de Inteligencia Artificial:** Descripción de las herramientas de IA consultadas, las consultas realizadas y el procedimiento utilizado por el equipo para evaluar y validar las recomendaciones obtenidas.
 
-** Declaración de uso de Inteligencia Artificial
+## Declaración de uso de Inteligencia Artificial
 
 Durante el desarrollo de la actividad se utilizaron herramientas de Inteligencia Artificial como recurso de consulta y apoyo técnico.
 
