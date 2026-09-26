@@ -17,13 +17,13 @@ Nota: Aunque se establecieron responsabilidades principales para organizar el tr
 
 La Wiki se encuentra organizada de acuerdo con las principales etapas desarrolladas durante el proyecto.
 
-**1. Análisis y diseño de la solución:**  Descripción del problema de automatización, identificación de las etapas del proceso y planteamiento de la estrategia utilizada para controlar el sistema.
+**Fase 1 ‐ Maquetación y estructuración del cuerpo del proyecto**  Descripción del problema de automatización, identificación de las etapas del proceso y planteamiento de la estrategia utilizada para controlar el sistema.
 
-**2. Implementación en CODESYS:** Desarrollo de la lógica de control mediante Ladder Diagram (LD), incluyendo estados de operación, temporizadores, control secuencial, condiciones de inicio, Reset y parada de emergencia.
+**Fase 2 ‐ Temporizadores e inicio desarrollo HMI** Desarrollo de la lógica de control mediante Ladder Diagram (LD), incluyendo estados de operación, temporizadores, control secuencial, condiciones de inicio, Reset y parada de emergencia.
 
-**3. Desarrollo de la interfaz HMI:** Diseño de la interfaz para representar visualmente el funcionamiento del proceso, incluyendo el recorrido de las mandarinas, llenado de las cajas, desplazamiento de cajas completas e indicadores temporales.
+**Fase 3 ‐ Funcionamiento Inicial del HMI** Diseño de la interfaz para representar visualmente el funcionamiento del proceso, incluyendo el recorrido de las mandarinas, llenado de las cajas, desplazamiento de cajas completas e indicadores temporales.
 
-**4. Validación mediante simulación:** Pruebas realizadas en CODESYS para verificar la secuencia de funcionamiento, temporización, llenado, cambio de caja, Reset y comportamiento ante una parada de emergencia.
+**Fase 4 ‐ Pruebas finales y Funcionamiento completo** Pruebas realizadas en CODESYS para verificar la secuencia de funcionamiento, temporización, llenado, cambio de caja, Reset y comportamiento ante una parada de emergencia.
 
 **5. Implementación en OpenPLC y prototipo físico:** Adaptación de la lógica desarrollada y validada previamente para su integración con las entradas, salidas y elementos utilizados en el prototipo físico.
 
