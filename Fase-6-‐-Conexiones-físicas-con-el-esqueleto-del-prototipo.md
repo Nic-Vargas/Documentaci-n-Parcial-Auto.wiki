@@ -95,3 +95,9 @@ En esta adaptación física no se implementó una entrada independiente de emerg
 <img width="416" height="216" alt="image" src="https://github.com/user-attachments/assets/adfd566d-f77a-43b9-a229-e1b949dc8a79" />
 
 Figura 15. Elementos físicos utilizados para iniciar y reiniciar el sistema.
+
+## Resultado de la implementación
+
+La implementación en OpenPLC permitió trasladar la secuencia previamente desarrollada a un sistema físico controlado mediante Arduino Uno, la incorporación de sensores permitió reemplazar varias condiciones temporales de la simulación por eventos asociados directamente al comportamiento real del proceso. De esta manera, el sistema puede detectar el paso de las mandarinas, determinar la presencia de una caja, controlar el llenado, retirar una caja completa y posicionar una nueva para continuar el ciclo, el control PWM permitió además integrar el movimiento de las tres bandas transportadoras mediante los drivers de los motores, mientras que los indicadores luminosos facilitaron la identificación de los principales estados de operación.
+
+Finalmente, las pruebas realizadas sobre el prototipo permitieron comprobar el funcionamiento integrado de entradas, lógica de control, secuencia automática, sensores, actuadores e indicadores, obteniendo una representación física funcional del proceso automático de transporte y empaquetado planteado.
