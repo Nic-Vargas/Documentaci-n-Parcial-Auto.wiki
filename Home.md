@@ -25,11 +25,9 @@ La Wiki se encuentra organizada de acuerdo con las principales etapas desarrolla
 
 **Fase 4 ‐ Pruebas finales y Funcionamiento completo** Pruebas realizadas en CODESYS para verificar la secuencia de funcionamiento, temporización, llenado, cambio de caja, Reset y comportamiento ante una parada de emergencia.
 
-**5. Implementación en OpenPLC y prototipo físico:** Adaptación de la lógica desarrollada y validada previamente para su integración con las entradas, salidas y elementos utilizados en el prototipo físico.
+**Fase 5 ‐ Migración a OpenPLC:** Adaptación de la lógica desarrollada y validada previamente para su integración con las entradas, salidas y elementos utilizados en el prototipo físico.
 
-**6. Evidencias y resultados:** Registro de las pruebas realizadas y evidencias del funcionamiento de la solución desarrollada.
-
-**7. Declaración de uso de herramientas de Inteligencia Artificial:** Descripción de las herramientas de IA consultadas, las consultas realizadas y el procedimiento utilizado por el equipo para evaluar y validar las recomendaciones obtenidas.
+**Fase 6 ‐ Conexiones físicas con el esqueleto del prototipo** Registro de las pruebas realizadas y evidencias del funcionamiento de la solución desarrollada.
 
 ## Declaración de uso de Inteligencia Artificial
 
