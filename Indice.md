@@ -35,7 +35,7 @@ La Wiki se encuentra organizada de acuerdo con las principales etapas desarrolla
 
 Durante el desarrollo de la actividad se utilizaron herramientas de Inteligencia Artificial como recurso de consulta y apoyo técnico.
 
-Herramienta consultada: ChatGPT – OpenAI
+Herramienta consultada: ChatGPT – OpenAI y ClaudeAI
 
 **Finalidad de la consulta**
 
@@ -46,6 +46,7 @@ La herramienta fue utilizada como apoyo para explorar alternativas conceptuales 
 Para garantizar la transparencia sobre el uso de la herramienta, se proporciona a continuación el registro correspondiente:
 
 https://chatgpt.com/share/6ab7c79c-9b70-83e9-baa1-bda4d29b2d10
+https://claude.ai/share/05e32139-ed43-4cd7-aa8a-0adcb6352623
 
 **Validación de la información proporcionada por la IA**
 
